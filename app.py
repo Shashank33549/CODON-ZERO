@@ -683,21 +683,23 @@ with right:
 
     if st.session_state.status == "SAFE":
 
-        st.success(st.success(f"""
-### AI Assessment
+        if st.session_state.status == "SAFE":
 
-Confidence : {st.session_state.confidence}%
+            st.success(f"""
+        ### AI Assessment
 
-✅ Employee identity verified
+        Confidence : {st.session_state.confidence}%
 
-✅ Correct department
+        ✅ Employee identity verified
 
-✅ Expected location
+        ✅ Correct department
 
-✅ Expected system
+        ✅ Expected location
 
-No anomaly detected.
-"""))
+        ✅ Expected system
+
+        No anomaly detected.
+        """)
 
     else:
 
